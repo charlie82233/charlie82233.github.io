@@ -441,7 +441,7 @@ export default function App() {
         <footer>
           <div className="wrap">
             <span>© 2026 陳靖澄 Ching-Cheng Chen</span>
-            <span>Built with React &amp; Vite · Deployed via GitHub Actions</span>
+            <span>Built with React, Vite &amp; GitHub Actions</span>
           </div>
         </footer>
       </div>
